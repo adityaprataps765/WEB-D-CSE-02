@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Room Booking</title>
+  <link rel="stylesheet" href="Practical2.css">
+</head>
+<body>
+
+<main class="container">
+  <h1>Hotel Room Booking</h1>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Guest Details</legend>
+
+      <div class="row">
+        <div>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Anita Verma" minlength="3" required>
+          <small class="error">Enter at least 3 characters</small>
+        </div>
+        <div>
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="anita@example.com" required>
+          <small class="error">Enter a valid email address</small>
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label for="pin">PIN Code</label>
+          <input type="text" id="pin" name="pin" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required>
+          <small class="error">PIN code must have 6 digits</small>
+        </div>
+        <div>
+          <label for="guests">Number of Guests</label>
+          <input type="number" id="guests" name="guests" min="1" max="6" required>
+          <small class="error">Choose between 1 and 6 guests</small>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Stay Details</legend>
+
+      <div class="row">
+        <div>
+          <label for="checkin">Check-in Date</label>
+          <input type="date" id="checkin" name="checkin" required><fieldset>
+  <legend>Stay Details</legend>
+
+  <div class="row">
+    <div>
+      <label for="checkin">Check-in Date</label>
+      <input type="date" id="checkin" name="checkin" min="2027-01-01" required>
+      <small class="error">Choose a date from 1 January 2027</small>
+    </div>
+    <div>
+      <label for="checkout">Check-out Date</label>
+      <input type="date" id="checkout" name="checkout" min="2027-01-02" required>
+      <small class="error">Choose a date from 2 January 2027</small>
+    </div>
+  </div>
+
+  <label for="room">Room Type</label>
+  <select id="room" name="room" required>
+    <option value="">-- Select a room --</option>
+    <option value="standard">Standard Room</option>
+    <option value="deluxe">Deluxe Room</option>
+    <option value="suite">Suite</option>
+  </select>
+  <small class="error">Please select a room type</small>
+</fieldset>
